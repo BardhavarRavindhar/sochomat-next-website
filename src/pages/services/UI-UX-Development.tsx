@@ -6,10 +6,10 @@ import { fadeIn } from "@/components/AnimationVariants";
 import Image from 'next/image';
 import UIUXBigImg from '@/assets/ui-ux-big-img.jpg';
 import UiUxImg from '@/assets/ui-ux-circle-img.svg';
-import FAQAccordion from "@/components/FaqAccordion";
+import FAQAccordion from "@/components/faqAccordion";
 import Footer from "@/pages/footer";
-import ClientTestimonials from '@/components/Testimonials';
-import LogoBrands from '@/components/LogoBrands';
+import ClientTestimonials from '@/components/testimonials';
+import LogoBrands from '@/components/logoBrands';
 
 const UIUXDevelopment = () => {
     return <div>

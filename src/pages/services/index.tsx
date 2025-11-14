@@ -6,10 +6,10 @@ import { motion } from 'framer-motion';
 import { fadeIn } from "@/components/AnimationVariants";
 import Image from 'next/image';
 import DesignEngineeringImg from '@/assets/design-and-engineering-services.jpg';
-import FAQAccordion from "@/components/FaqAccordion";
+import FAQAccordion from "@/components/faqAccordion";
 import Footer from "@/pages/footer";
-import LogoBrands from '@/components/LogoBrands';
-import DragSlider from '@/components/DragSlider';
+import LogoBrands from '@/components/logoBrands';
+import DragSlider from '@/components/dragSlider';
 
 export default function Index() {
 

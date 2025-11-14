@@ -1,7 +1,7 @@
 
 import React from 'react';
 import Header from '../header';
-import FAQAccordion from "@/components/FaqAccordion";
+import FAQAccordion from "@/components/faqAccordion";
 import Footer from "@/pages/footer";
 import Select from "react-select";
 

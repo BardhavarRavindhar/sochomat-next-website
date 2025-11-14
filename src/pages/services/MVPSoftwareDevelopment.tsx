@@ -5,11 +5,11 @@ import { motion } from 'framer-motion';
 import { fadeIn } from "@/components/AnimationVariants";
 import Image from 'next/image';
 import MVPImg from '@/assets/mvp-img.jpg';
-import FAQAccordion from "@/components/FaqAccordion";
+import FAQAccordion from "@/components/faqAccordion";
 import Footer from "@/pages/footer";
-import ClientTestimonials from '@/components/Testimonials';
-import LogoBrands from '@/components/LogoBrands';
-import OurTechnology from '@/components/OurTechnology';
+import ClientTestimonials from '@/components/testimonials';
+import LogoBrands from '@/components/logoBrands';
+import OurTechnology from '@/components/ourTechnology';
 
 const MVPSoftwareDevelopment = () => {
     return <div>

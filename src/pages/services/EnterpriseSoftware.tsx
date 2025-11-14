@@ -6,10 +6,10 @@ import { fadeIn } from "@/components/AnimationVariants";
 import Image from 'next/image';
 import EnterpriseSoftwareBigImg from '@/assets/enterprise-software-big-img.jpg';
 import EnterpriseSoftwareImg from '@/assets/enterprise-oftware-img.jpg';
-import FAQAccordion from "@/components/FaqAccordion";
+import FAQAccordion from "@/components/faqAccordion";
 import Footer from "@/pages/footer";
-import ClientTestimonials from '@/components/Testimonials';
-import LogoBrands from '@/components/LogoBrands';
+import ClientTestimonials from '@/components/testimonials';
+import LogoBrands from '@/components/logoBrands';
 
 const EnterpriseSoftware = () => {
     return <div>

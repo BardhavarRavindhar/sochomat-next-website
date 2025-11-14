@@ -6,13 +6,13 @@ import Link from 'next/link';
 import VideoPlayer from "@/components/VideoPlayer";
 import { fadeIn } from "@/components/AnimationVariants";
 import Image from 'next/image';
-import OurTechnology from '@/components/OurTechnology';
+import OurTechnology from '@/components/ourTechnology';
 import AboutImg from '@/assets/about-img.svg';
-import LogoBrands from "@/components/LogoBrands";
-import ClientTestimonials from "@/components/Testimonials";
-import FAQAccordion from "@/components/FaqAccordion";
+import LogoBrands from "@/components/logoBrands";
+import ClientTestimonials from "@/components/testimonials";
+import FAQAccordion from "@/components/faqAccordion";
 import Footer from "@/pages/footer";
-import DragSlider from "@/components/DragSlider";
+import DragSlider from "@/components/dragSlider";
 
 export default function Index() {
   const videoSrc = '/videos/video.mp4';
