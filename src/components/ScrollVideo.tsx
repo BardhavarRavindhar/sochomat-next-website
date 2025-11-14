@@ -1,0 +1,50 @@
+// ScrollVideo.tsx
+import styles from '@/styles/CustomCursor.module.css';
+import { useScroll, useTransform, motion } from 'framer-motion';
+import { useRef } from 'react';
+
+export default function ScrollVideo() {
+    const videoboxRef = useRef(null);
+    const { scrollYProgress } = useScroll({
+        target: videoboxRef,
+        offset: ['10% 30%', '100% 10%'],
+    });
+
+    // Define the transformations based on scrollYProgress
+    const scale = useTransform(scrollYProgress, [0, 1], [1, 4.1]);
+
+    // Adjust translateX to fix video position from the right when scrolling down
+    const fixedPositionTranslateX = useTransform(scrollYProgress, [0, 1], [0, -530]);
+    const fixedPositionTranslateY = useTransform(scrollYProgress, [0, 1], [0, 450]);
+
+    // Combine the transformations into a single object
+    const transformStyle = {
+        translateX: fixedPositionTranslateX, // Use the adjusted translateX value
+        translateY: fixedPositionTranslateY,
+        scale,
+        originX: "center", // Set the transform origin for the X-axis to center
+        originY: "center", // Set the transform origin for the Y-axis to center
+        perspective: '1200px',
+    };
+
+    return (
+        <div ref={videoboxRef} className={styles.videobox}>
+            <div className={styles.videowrp}>
+                <motion.div className={styles.el} style={transformStyle}>
+                    <div className={styles.videodiv1}>
+                        <div className={styles.videodiv2}>
+                            <video 
+                                autoPlay
+                                loop
+                                muted
+                                controls
+                                className={`${styles.videos}`}>
+                                <source src="/videos/video.mp4" type="video/mp4" />
+                            </video>
+                        </div>
+                    </div>
+                </motion.div>
+            </div>
+        </div>
+    );
+}
